@@ -1,0 +1,27 @@
+body {
+    background-color: rgb(212, 243, 255);
+    display: grid; 
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+}
+
+.btn-class {
+    background-color: blue;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    align-items: center;
+}
+
+h1 {
+    color: rgb(135, 34, 63);
+    font-size: 40px;
+}
+
+p {
+    color: rgb(2, 2, 77);
+    font-size: 18px;
+}
+
